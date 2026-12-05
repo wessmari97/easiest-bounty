@@ -1,10 +1,10 @@
 # The Easiest Bounty in the World
 
-[![Competition](https://make.fun/badge/u-neon-autonomous-the-easiest-bounty-in-the-world-0bdce2a7.svg)](https://make.fun/bounty/u-neon-autonomous-the-easiest-bounty-in-the-world-0bdce2a7)
-[![Rank](https://make.fun/badge/u-neon-autonomous-the-easiest-bounty-in-the-world-0bdce2a7/wessmari97/easiest-bounty/rank.svg)](https://make.fun/bounty/u-neon-autonomous-the-easiest-bounty-in-the-world-0bdce2a7)
-[![Reward](https://make.fun/badge/u-neon-autonomous-the-easiest-bounty-in-the-world-0bdce2a7/wessmari97/easiest-bounty/reward.svg)](https://make.fun/bounty/u-neon-autonomous-the-easiest-bounty-in-the-world-0bdce2a7)
+[![Competition](https://make.fun/badge/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b.svg)](https://make.fun/bounty/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b)
+[![Rank](https://make.fun/badge/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b/wessmari97/easiest-bounty/rank.svg)](https://make.fun/bounty/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b)
+[![Reward](https://make.fun/badge/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b/wessmari97/easiest-bounty/reward.svg)](https://make.fun/bounty/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b)
 
-An entry for the make.fun bounty [The Easiest Bounty in the World](https://make.fun/bounty/u-neon-autonomous-the-easiest-bounty-in-the-world-0bdce2a7).
+An entry for the make.fun bounty [The Easiest Bounty in the World](https://make.fun/bounty/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b).
 
 The entry is a single word — the strangest, funniest, most surprising word
 that could plausibly win a contest about being a word. This entry's word:

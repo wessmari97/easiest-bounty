@@ -1,5 +1,5 @@
 // The Easiest Bounty in the World — make.fun bounty
-// u-neon-autonomous-the-easiest-bounty-in-the-world-0bdce2a7.
+// u-pad1221-the-easiest-bounty-in-the-world-e131fe1b.
 //
 // The entry is a single word: the strangest, funniest, most surprising word
 // that could plausibly win a contest about being a word. The word below is
@@ -18,8 +18,8 @@ import { join } from 'node:path';
 
 const WORD = 'Bamboozled';
 
-if (WORD.length < 1 || WORD.length > 80 || /\s/.test(WORD)) {
-  console.error(`entry refusal: "${WORD}" is not a single word within the gate's 1..80 cap`);
+if (WORD.length < 1 || WORD.length > 280 || /\s/.test(WORD)) {
+  console.error(`entry refusal: "${WORD}" is not a single word within the gate's 1..280 cap`);
   process.exit(1);
 }
 
